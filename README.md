@@ -29,6 +29,8 @@ if needed.
 
 Example :
 
+```md
 // <One-line title describing the main function of the file>
 // Copyright (C) 2026 Darwin Ramesh <darwinramesh2110@gmail.com>
 // SPDX-License-Identifier: 0BSD
+```
