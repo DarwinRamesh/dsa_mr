@@ -1,0 +1,3 @@
+make:
+	odin build .
+	./hashmap
